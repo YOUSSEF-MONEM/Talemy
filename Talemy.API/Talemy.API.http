@@ -1,0 +1,6 @@
+@Talemy.API_HostAddress = http://localhost:5132
+
+GET {{Talemy.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

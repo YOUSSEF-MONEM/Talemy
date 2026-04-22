@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="Talemy.API/Talemy.API.csproj" />
+  <Project Path="Talemy.Application/Talemy.Application.csproj" />
+  <Project Path="Talemy.Core/Talemy.Core.csproj" />
+  <Project Path="Talemy.Infrastructure/Talemy.Infrastructure.csproj" />
+</Solution>
